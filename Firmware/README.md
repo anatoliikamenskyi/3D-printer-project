@@ -4,6 +4,7 @@ The latest firmware flashed onto the printer's control board.
 
 - **Firmware:** [Marlin](https://github.com/MarlinFirmware/Marlin) 2.1
 - **Board:** Makerbase MKS Robin Nano V1.2
+- **Drivers:** MKS-TMC2225 V1.0
 
 ## My changes
 - Bed and build height: [X × Y × Z mm]
