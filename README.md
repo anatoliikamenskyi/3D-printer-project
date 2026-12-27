@@ -6,7 +6,7 @@ A Cartesian FDM printer that I rebuilt from an old, broken CTC Prusa i3 Pro B fo
 Many years ago I wanted to build my own 3D printer. I gathered most of the parts and modeled an assembly in KOMPAS-3D, but for various reasons I never finished it. This project is a spiritual successor to that idea.
 
 ## First version
-[▶ Watch the first print](media/First%20print.mp4)
+
 
 A calibration cube printed after the first version was properly configured:
 
