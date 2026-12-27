@@ -7,6 +7,8 @@ Many years ago I wanted to build my own 3D printer. I gathered most of the parts
 
 ## First version
 
+https://github.com/user-attachments/assets/ce9abec3-cf98-4fe0-99b9-c7905517a33b
+One of the first prints
 
 A calibration cube printed after the first version was properly configured:
 
